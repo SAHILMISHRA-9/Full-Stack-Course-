@@ -1,13 +1,56 @@
-export default function App(){
-  const fruitlist=['apple','banana','cherry'];
+// import {useState} from 'react-dom/client'
 
-    return(
-      <ul>
-        {fruitlist.map(fruit =>
-          <li key={fruit}>{fruit}</li>
-        )}
-      </ul>
-    )
+export default function App(){
+  // const fruitlist=['apple','banana','cherry'];
+
+  //   return(
+  //     <ul>
+  //       {fruitlist.map(fruit =>
+  //         <li key={fruit}>{fruit}</li>
+  //       )}
+  //     </ul>
+  //   )
+
+  // const users=[
+  //   { id: 1, name: 'John', age: 30},
+  //   { id: 2, name: 'Jane', age: 25},
+  //   { id: 3, name: 'Bob', age: 35},
+  // ]
+
+  // return(
+  //   <ul>
+  //     {users.map(user =>
+  //       <li key={user.id}>{user.name} is {user.age} years old</li>
+  //     )}
+  //   </ul>
+  // )
+
+  // const fruitList=['apple','banana','cherry']
+
+  // return(
+  //   <ul>
+  //     {fruitList.map((fruit, index, array)=>
+  //       <li key={fruit}>
+  //         Name: {fruit}, Index: {index}, Array: {array}
+  //       </li>
+  //     )}
+  //   </ul>
+  // )
+
+  // const [count,setCount]=useState(0);
+  // <button onClick={()=> setCount(count+1)}>
+  //   Count: {count}
+  // </button>
+
+  // const numberOne=[1,2,3];
+  // const numberTwo=[4,5,6];
+  // const combined=[...numberOne,...numberTwo];
+
+  // return(
+  //   <h1>{combined}</h1>
+  // )
+
+  
 }
 
 
