@@ -1,10 +1,15 @@
 export default function App(){
-  return(
-    <div className="App">
-      <h1>HELOO REACT RIVISION</h1>
-    </div>
-  )
+  const fruitlist=['apple','banana','cherry'];
+
+    return(
+      <ul>
+        {fruitlist.map(fruit =>
+          <li key={fruit}>{fruit}</li>
+        )}
+      </ul>
+    )
 }
+
 
 
 
