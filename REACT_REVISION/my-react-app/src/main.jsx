@@ -23,6 +23,7 @@ createRoot(document.getElementById("root")).render(
     {/* <App color="red" brand="BMW" model="M5" year={1969}/> */}
     {/* <App color="red" brand={x} model="M5" year={1969}/> */}
     {/* <App years={x} carinfo={y}/> */}
-    <App />
+    {/* <App brand="Ford" model="Mustang" color="Red" year={1969}/> */}
+    <App brand="Ford"/>
   </StrictMode>
 )

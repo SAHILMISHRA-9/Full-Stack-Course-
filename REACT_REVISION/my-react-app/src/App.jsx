@@ -4,7 +4,10 @@
 //   )
 // }
 
-import Car from "./components/vehicle";
+import Daughter from "./components/Daughter";
+import Son from "./components/Son";
+
+// import Car from "./components/vehicle";
 
 // the props can be named anything as you want
 
@@ -32,21 +35,60 @@ import Car from "./components/vehicle";
 
 
 
+// export default function App(){
+//   return(
+//     <>
+//       <h1>Who lives in my garage?</h1>
+//       <Car brand="Ford"/>
+//     </>
+//   )
+// }
+
+
+// export default function App({color}){
+//   return(
+//     <h1>The color of car is {color}</h1>
+//   )
+// }
+
+
+// export default function App(porps){
+//   const {brand,model}=porps;
+//   return(
+//     <h1>I love my {brand} {model}</h1>
+//   )
+// }
+
+
+// export default function App({color,brand,...rest}){
+//   return(
+//     <h2>My {brand} {rest.model} is {color}</h2>
+//   )
+// }
+
+
+// export default function App({color="blue",brand}){
+//   return(
+//     <h2>My {color} {brand}!</h2>
+//   )
+// }
+
+
 export default function App(){
   return(
-    <>
-      <h1>Who lives in my garage?</h1>
-      <Car brand="Ford"/>
-    </>
+    <div>
+      <h1>My two children</h1>
+      <Son>
+        <p>This was written in the Parent component,
+          but displayed as a part of the son component
+        </p>
+      </Son>
+      <Daughter>
+        <p>This was written in the Parent component but displayed as a part of the Daughter component</p>
+      </Daughter>
+    </div>
   )
 }
-
-
-
-
-
-
-
 
 
 
