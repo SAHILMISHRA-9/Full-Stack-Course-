@@ -1,3 +1,59 @@
+// export default function App(props){
+//   return(
+//     <h2>I am a {props.brand}</h2>
+//   )
+// }
+
+import Car from "./components/vehicle";
+
+// the props can be named anything as you want
+
+
+// export default function App(props){
+//   return(
+//     <h1>I am a {props.color} {props.brand} {props.model} of {props.year}</h1>
+//   )
+// }
+
+// export default function App(props){
+//   return(
+//     <>
+//       <h2>My {props.carinfo.name} {props.carinfo.model}!</h2>
+//     </>
+//   )
+// }
+
+// export default function App(props){
+//   return(
+//     <h2>My car is a {props.carinfo[0]} {props.carinfo[1]}!</h2>
+//   )
+// }
+
+
+
+
+export default function App(){
+  return(
+    <>
+      <h1>Who lives in my garage?</h1>
+      <Car brand="Ford"/>
+    </>
+  )
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // import Car from "./components/vehicle";
 
 // export default function App(){
@@ -19,25 +75,6 @@
 //     return <h2>Hi, I am a {this.state.color} Car!</h2>
 //   }
 // }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 // const myElement=<h1>I love JSX! and my solving is {5+5}</h1>;
 

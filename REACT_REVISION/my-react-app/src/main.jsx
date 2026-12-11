@@ -8,9 +8,21 @@ import App from './App.jsx'
 //     <App />
 //   </StrictMode>,
 // )
+// let x="BMW";
+
+// let x=[1964,1965,1966]
+// let y={name:"Ford", model:"Mustang"};
+
+// const carInfo=["Ford","Mustang"];
+
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <App /*color="red"*//>
+    {/* <App color="red"/> */}
+    {/* <App brand="Ford"/> */}
+    {/* <App color="red" brand="BMW" model="M5" year={1969}/> */}
+    {/* <App color="red" brand={x} model="M5" year={1969}/> */}
+    {/* <App years={x} carinfo={y}/> */}
+    <App />
   </StrictMode>
 )
