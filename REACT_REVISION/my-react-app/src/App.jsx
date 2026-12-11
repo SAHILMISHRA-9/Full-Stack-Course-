@@ -73,6 +73,30 @@
 // }
 
 
+// export default function App(){
+//   const myfunc=()=>{
+//     alert('Hello World');
+//   };
+//   return(
+//     <button onClick={myfunc} disabled={false}>Click me</button>
+//   )
+// }
+
+
+// export default function App(){
+//   const myStyles={
+//     color:"red",
+//     fontSize:"20px",
+//     backgroundColor: "lightyellow",
+//     // styles are stored in a object and are written in a camel case
+//   }
+
+//   return(
+//     <>
+//       <h1 style={myStyles}>My Car</h1>
+//     </>
+//   )
+// }
 
 
 
