@@ -1,11 +1,64 @@
+function MissedGoal(){
+  return <h1>MISSED!</h1>;
+}
+function MadeGaol(){
+  return <h1>Goal!</h1>
+}
+
+// export default function App(props){
+//   const isGoal=props.isGoal;
+//   if(isGoal){
+//     return <MadeGaol />
+//   }
+//   return <MissedGoal />
+// }
+
+
+export default function App(props){
+  return(
+    <>
+      {props.brand && <h1>My car is a {props.brand}</h1>}
+    </>
+  )
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // export default function App(props){
 //   return(
 //     <h2>I am a {props.brand}</h2>
 //   )
 // }
 
-import Daughter from "./components/Daughter";
-import Son from "./components/Son";
+// import Daughter from "./components/Daughter";
+// import Football from "./components/Football";
+// import Shoot from "./components/Football";
+// import Son from "./components/Son";
 
 // import Car from "./components/vehicle";
 
@@ -74,23 +127,28 @@ import Son from "./components/Son";
 // }
 
 
-export default function App(){
-  return(
-    <div>
-      <h1>My two children</h1>
-      <Son>
-        <p>This was written in the Parent component,
-          but displayed as a part of the son component
-        </p>
-      </Son>
-      <Daughter>
-        <p>This was written in the Parent component but displayed as a part of the Daughter component</p>
-      </Daughter>
-    </div>
-  )
-}
+// export default function App(){
+//   return(
+//     <div>
+//       <h1>My two children</h1>
+//       <Son>
+//         <p>This was written in the Parent component,
+//           but displayed as a part of the son component
+//         </p>
+//       </Son>
+//       <Daughter>
+//         <p>This was written in the Parent component but displayed as a part of the Daughter component</p>
+//       </Daughter>
+//     </div>
+//   )
+// }
 
 
+// export default function App(){
+//   return(
+//     <Football></Football>
+//   )
+// }
 
 
 
