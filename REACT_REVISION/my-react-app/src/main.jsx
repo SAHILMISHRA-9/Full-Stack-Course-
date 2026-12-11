@@ -25,6 +25,9 @@ createRoot(document.getElementById("root")).render(
     {/* <App years={x} carinfo={y}/> */}
     {/* <App brand="Ford" model="Mustang" color="Red" year={1969}/> */}
     {/* <App brand="Ford"/> */}
-    <App isGoal={true}/>
+    {/* <App isGoal={true}/> */}
+    {/* <App brand="Ford"/> */}
+    {/* <App isGoal={true}/> */}
+    <App />
   </StrictMode>
 )

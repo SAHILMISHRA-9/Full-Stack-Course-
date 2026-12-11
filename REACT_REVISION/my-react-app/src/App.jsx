@@ -1,9 +1,32 @@
-function MissedGoal(){
-  return <h1>MISSED!</h1>;
-}
-function MadeGaol(){
-  return <h1>Goal!</h1>
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// function MissedGoal(){
+//   return <h1>MISSED!</h1>;
+// }
+// function MadeGaol(){
+//   return <h1>Goal!</h1>
+// }
 
 // export default function App(props){
 //   const isGoal=props.isGoal;
@@ -14,17 +37,68 @@ function MadeGaol(){
 // }
 
 
-export default function App(props){
-  return(
-    <>
-      {props.brand && <h1>My car is a {props.brand}</h1>}
-    </>
-  )
-}
+// export default function App(props){
+//   return(
+//     <>
+//       {props.brand && <h1>My car is a {props.brand}</h1>}
+//     </>
+//   )
+// }
 
 
+// export default function App(props){
+//   const isGoal=props.isGoal;
+//   return(
+//     <>
+//       {isGoal ? <MadeGaol/> : <MissedGoal />}
+//     </>
+//   )
+// }
 
 
+// export default function App(){
+//   const cars=['Ford','BMW','Audi'];
+//   return(
+//     <>
+//       <h1>My Cars:</h1>
+//       <ul>
+//         {cars.map((car)=>
+//           <li>I am a {car}</li>
+//         )}
+//       </ul>
+//     </>
+//   );
+// }
+
+
+// export default function App(){
+//   const cars=[
+//     {id:1001, brand:'Ford'},
+//     {id:1002, brand:'BMW'},
+//     {id:1003, brand:'Audi'}
+//   ]
+//   return(
+//     <>
+//       <h1>My cars:</h1>
+//       <ul>
+//         {cars.map((car)=> <li key={car.id}>I am a {car.brand}</li>)}
+//       </ul>
+//     </>
+//   )
+// }
+
+
+// export default function App(){
+//   const cars=['ford','BMW','Audi'];
+//   return(
+//     <>
+//       <h1>My Cars:</h1>
+//       <ul>
+//         {cars.map((car,index)=> <li key={index}>I am a {car}</li>)}
+//       </ul>
+//     </>
+//   )
+// }
 
 
 
