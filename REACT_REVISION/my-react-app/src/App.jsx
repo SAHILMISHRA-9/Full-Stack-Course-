@@ -99,6 +99,25 @@
 // }
 
 
+// export default function App(){
+//   const x=12;
+//   let y="Apple";
+//   if(x<10){
+//     y="banana";
+//   }
+//   return(
+//     <h1>{y}</h1>
+//   )
+// }
+
+// export default function App(){
+//   const x=5;
+//   return(
+//     <h1>{x<10? "banana":"Apple"}</h1>
+//   )
+// }
+
+
 
 
 
