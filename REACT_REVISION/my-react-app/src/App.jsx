@@ -1,15 +1,104 @@
+// export default function App(){
+//   return(
+//     <form>
+//       <label>Enter your name:
+//         <input type="text"/>
+//       </label>
+//     </form>
+//   )
+// }
 
 
+// import { useState } from "react";
+
+// export default function App(){
+//   const [name,setName]=useState("John");
+
+//   function handleChange(e){
+//     setName(e.target.value);
+//   }
+
+//   return(
+//     <form>
+//       <label>Enter your name:
+//         <input 
+//           type="text"
+//           value={name}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <p>Current Value: {name}</p>
+//     </form>
+//   )
+// }
 
 
+// import { use, useState } from "react";
+
+// export default function App(){
+//   const [name, setName]=useState("")
+
+//   function handleChange(e){
+//     setName(e.target.value)
+//   }
+
+//   return(
+//     <form>
+//       <label>Enter your name:
+//         <input
+//           type="text"
+//           value={name}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <input type="submit"/>
+//     </form>
+//   )
+// }
 
 
+// import { useState } from "react";
+
+// export default function App(){
+//   const [mytxt, setMytxt]=useState("")
+
+//   function handleChange(e){
+//     setMytxt(e.target.value);
+//   }
+
+//   return(
+//     <form>
+//       <label>Enter your name:
+//         <textarea
+//           value={mytxt}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <p>Current value: {mytxt}</p>
+//     </form>
+//   )
+// }
 
 
+import { useState } from "react";
 
+export default function App(){
+  const [myCar, setMyCar]=useState("Ford")
 
+  const handleChange = (event) =>{
+    setMyCar(event.target.value)
+  }
 
-
+  return(
+    <form>
+      <select value={myCar} onChange={handleChange}>
+        <option value="Ford">Ford</option>
+        <option value="Volvo">Volvo</option>
+        <option value="Fiat">Fiat</option>
+      </select>
+    </form>
+  )
+}
 
 
 
