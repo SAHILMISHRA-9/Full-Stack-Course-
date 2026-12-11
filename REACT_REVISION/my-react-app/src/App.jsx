@@ -1,12 +1,77 @@
-const myElement=<h1>I love JSX!</h1>;
+// const myElement=<h1>I love JSX! and my solving is {5+5}</h1>;
 
-export default function App(){
-  return(
-    <div>
-      {myElement}
-    </div>
-  )
-}
+// const myElement=(
+//   <ul>
+//     <li>Apples</li>
+//     <li>Bananas</li>
+//     <li>Cherries</li>
+//   </ul>
+// )
+
+// const myElement=(
+//   <div>
+//     <p>This is the first para</p>
+//     <p>This is the second para</p>
+//   </div>
+// )
+
+// const myElement=(
+//   <>
+//     <p>This is the first para</p>
+//     <p>This is the second para</p>
+//   </>
+// )
+
+// const myElement=<input type="text" />
+
+// const myElement=<h1 className="myclass">Hello World</h1>
+
+// const myElement=<h1>Hello {/*Wonderful*/} World</h1>
+
+// const brand="Ford";
+// const model="Mustang";
+// const myElement=(
+//   <>
+//     <h2>My Car</h2>
+//     <p>It is a {218*1.36} horsepower.</p>
+//   </>
+// )
+
+// function ktwohp(kw){
+//   return kw*1.36
+// }
+
+// export default function App(){
+//   // const hp=218*1.36
+//   return(
+//     <>
+//       <h1>My car</h1>
+//       <p>It has {ktwohp(218)} horsepower</p>
+//     </>
+//   );
+// }
+
+
+// export default function App(){
+//   const myobj={
+//     name: "Fiat",
+//     model: "506",
+//     color: "white"
+//   };
+//   return(
+//     <>
+//       <h1>My car is a {myobj.color} {myobj.name} {myobj.model}</h1>
+//     </>
+//   )
+// }
+
+// export default function App(){
+//   const x="myclass"
+//   return(
+//     <h1 className={x}>Hello world</h1>
+//   )
+// }
+
 
 
 
