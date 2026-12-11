@@ -1,3 +1,31 @@
+import Car from "./components/vehicle";
+
+export default function App(){
+  return(
+    <>
+      <Car/>
+    </>
+  )
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // const myElement=<h1>I love JSX! and my solving is {5+5}</h1>;
 
 // const myElement=(
@@ -118,19 +146,37 @@
 // }
 
 
+// export default function App(){
+//   return(
+//     <h2>Hi, I am a Car!</h2>
+//   )
+// }
 
+// export default function App(props){
+//   return(
+//     <h2>I am a {props.color} Car!</h2>
+//   );
+// }
 
-
-
-
-
-
-
-
-
-
-
-
+// function Car(){
+//   return(
+//     <h2>I am a Car</h2>
+//   )
+// }
+// function Car(props){
+//   return(
+//     <h2>I am a {props.brand}!</h2>
+//   )
+// }
+// export default function Garage(){
+//   return(
+//     <>
+//       <h1>Who lives in my Garage?</h1>
+//       <Car brand="Ford"/>
+//       <Car brand="BMW"/>
+//     </>
+//   )
+// }
 
 
 
