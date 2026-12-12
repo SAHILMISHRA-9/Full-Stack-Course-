@@ -1,3 +1,157 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import styles from './components/Buttons/button.module.css'
+
+// export default function App(){
+//   return(
+//     <div>
+//       {/* <button className={`${styles.mybutton} ${styles.primary}`}> */}
+//       <button className={styles.primary}>
+//         My Primary button
+//       </button>
+//       <button className={styles.secondary}>
+//         My Secondary button
+//       </button>
+//     </div>
+//   )
+// }
+
+
+// import styles from './components/Buttons/button.module.css'
+
+
+// export default function App(){
+//   return(
+//     <div>
+//       <h1 className="myheader">MY header</h1>
+//       <p className={styles.myparagraph}>
+//         My paragraph
+//       </p>
+//     </div>
+//   )
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// export default function App(){
+//     return(
+//       <>
+//         <h1 style={{color: "red"}}>Hello Styles</h1>
+//         <p>Add a little style</p>
+//       </>
+//     )
+// }
+
+
+// export default function App(){
+//   const myStyles={
+//     color:"white",
+//     backgroundColor:"Red",
+//     padding:"10px",
+//     fontFamily:"Sans-Serif"
+//   }
+//   return(
+//     <>  
+//       <h1 style={myStyles}>Hello Styles</h1>
+//       <p>Add a little style!</p>
+//     </>
+//   )
+// }
+// import './index.css'
+// import './index.css'
+// import styles from './index.module.css'
+
+// export default function App(){
+//   // const myStyles={
+//   //   color:"white",
+//   //   backgroundColor:"Red",
+//   //   padding:"20px",
+//   //   fontFamily:"Sans-Serif"
+//   // }
+//   return(
+//     <>
+//       {/* <h1 style={myStyles}>My header</h1> */}
+//       {/* <h1 className="bigred">My header</h1> */}
+//       <h1 className={styles.bigred}>My header</h1>
+//       <p>My para</p>
+//     </>
+//   )
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // import { useState } from "react";
 // import { Suspense, lazy } from "react";
 

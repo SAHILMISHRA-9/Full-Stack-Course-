@@ -1,0 +1,39 @@
+/* .mybutton{
+    padding:10px 20px;
+    border: none;
+    border-radius:4px;
+    cursor:pointer;
+} */
+
+.mybutton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.primary {
+    /* Composes classes */
+    composes:mybutton;
+  background-color: #007bff;
+  color: white;
+}
+
+.secondary {
+    composes:mybutton;
+  background-color: #6c757d;
+  color: white;
+}
+
+:global(.myheader){
+    padding: 10px;
+    font-size: 50px;
+    color: white;
+    background-color: dodgerblue;
+}
+
+.myparagraph{
+    font-size: 20px;
+    color: white;
+    background-color: purple;
+}
