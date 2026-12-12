@@ -1,36 +1,57 @@
-import { useState } from "react";
+// import { useState } from "react";
+
+// export default function App(){
+//   const [color,setColor]=useState("red");
+
+//   return(
+//     <>
+//       <h1>My favorite color is {color}</h1>
+//       <button
+//         type="button"
+//         onClick={()=>setColor("pink")}>
+//         Pink
+//       </button>
+//       <button
+//         type="button"
+//         onClick={()=>setColor("blue")}>
+//         Blue
+//       </button>
+//       <button
+//         type="button"
+//         onClick={()=>setColor("green")}>
+//         Green
+//       </button>
+//       <button
+//         type="button"
+//         onClick={()=>setColor("red")}>
+//         Red
+//       </button>
+//     </>
+//   )
+// }
+
+
+import { useState,useEffect } from "react";
 
 export default function App(){
-  const [color,setColor]=useState("red");
+  const [count,setCount]=useState(0);
+  const [calculation,setCalculation]=useState(0);
 
+  useEffect(()=>{
+    let timer=setTimeout(()=>{
+      setCount((count)=>count+1)
+    },1000);
+    return ()=>clearTimeout(timer)
+  },[]);
+  // return <h1>I have rendered {count} times!</h1>
   return(
     <>
-      <h1>My favorite color is {color}</h1>
-      <button
-        type="button"
-        onClick={()=>setColor("pink")}>
-        Pink
-      </button>
-      <button
-        type="button"
-        onClick={()=>setColor("blue")}>
-        Blue
-      </button>
-      <button
-        type="button"
-        onClick={()=>setColor("green")}>
-        Green
-      </button>
-      <button
-        type="button"
-        onClick={()=>setColor("red")}>
-        Red
-      </button>
+      <p>Count: {count}</p>
+      <button onClick={()=> setCount((c)=>c+1)}>+</button>
+      <p>Calculation: {calculation}</p>
     </>
   )
 }
-
-
 
 
 
