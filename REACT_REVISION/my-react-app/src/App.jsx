@@ -1,9 +1,41 @@
+// function withBorder(WrapperComponent){
+//   return function NewComponent(props){
+//     return(
+//       <div style={{border: '2px solid blue', padding: '10px'}}>
+//         <WrapperComponent {...props}/>
+//       </div>
+//     )
+//   }
+// }
 
+// function Greeting({name}){
+//   return <h1>Hello, {name}!</h1>
+// }
 
+// const GreetingWithBorder=withBorder(Greeting)
 
+// export default function App(){
+//   return(
+//     <div>
+//       <Greeting name="John"/>
+//       <GreetingWithBorder name="Jane"/>
+//     </div>
+//   )
+// }
 
+import {createRoot} from 'react-dom/client'
+import './MyStyle.scss'
 
-
+export default function App(){
+  return(
+    <>
+      <h1>My Header 1</h1>
+      <h2>My Header 2</h2>
+      <h3>My Header 3</h3>
+    </>
+    
+  )
+}
 
 
 
