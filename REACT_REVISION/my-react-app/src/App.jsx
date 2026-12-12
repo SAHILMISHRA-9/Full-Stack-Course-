@@ -1,25 +1,3 @@
-import { BrowserRouter, Routes, Route, Link, useParams } from 'react-router-dom';
-
-function Info() {
-  const { firstname } = useParams();
-  return <h1>Hello, {firstname}!</h1>;
-}
-
-export default function App() {
-  return (
-    <BrowserRouter>
-      <nav>
-        <Link to="/customer/Emil">Emil</Link> | 
-        <Link to="/customer/Tobias">Tobias</Link> |
-        <Link to="/customer/Linus">Linus</Link>
-      </nav>
-
-      <Routes>
-        <Route path="/customer/:firstname" element={<Info />} />
-      </Routes>
-    </BrowserRouter>
-  );
-}
 
 
 
@@ -37,6 +15,150 @@ export default function App() {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+// import { useState, useTransition } from "react";
+
+// export default function App(){
+//   const [text, setText]=useState("");
+//   const [results, setResult]=useState("")
+//   const [isPending, startTransition]=useTransition();
+
+//   const handleChange = (e) =>{
+//     setText(e.target.value)
+//     startTransition(()=>{
+//       setResult(e.target.value)
+//     })
+//   }
+
+//   return(
+//     <div>
+//       <input value={text} onChange={handleChange}/>
+//       {isPending ? (
+//         <p>Loading...</p>
+//       ):(
+//         <p>Search Result for {results}</p>
+//       )}
+//     </div>
+//   )
+// }
+
+
+
+// import { useState, useTransition } from 'react';
+
+// function SearchResults({ query }) {
+//   // Simulate slow search results
+//   const items = [];
+//   if (query) {
+//     for (let i = 0; i < 1000; i++) {
+//       items.push(<li key={i}>Result for {query} - {i}</li>);
+//     }
+//   }
+//   return <ul>{items}</ul>;
+// }
+
+// export default function App() {
+//   const [input, setInput] = useState('');
+//   const [query, setQuery] = useState('');
+//   const [isPending, startTransition] = useTransition();
+
+//   const handleChange = (e) => {
+//     // Urgent: Update input field
+//     setInput(e.target.value);
+    
+//     // Non-urgent: Update search results
+//     startTransition(() => {
+//       setQuery(e.target.value);
+//     });
+//   };
+
+//   return (
+//     <div>
+//       <input 
+//         type="text" 
+//         value={input} 
+//         onChange={handleChange} 
+//         placeholder="Type to search..."
+//       />
+//       {isPending && <p>Loading results...</p>}
+//       <SearchResults query={query} />
+//     </div>
+//   );
+// }
+
+
+// import { forwardRef, useRef } from 'react';
+
+// const MyInput = forwardRef((props, ref) => (
+//   <input ref={ref} {...props} />
+// ));
+
+// export default function App() {
+//   const inputRef = useRef();
+
+//   const focusInput = () => {
+//     inputRef.current.focus();
+//   };
+
+//   return (
+//     <div>
+//       <MyInput ref={inputRef} placeholder="Type here..." />
+//       <button onClick={focusInput}>Focus Input</button>
+//     </div>
+//   );
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import { BrowserRouter, Routes, Route, Link, useParams } from 'react-router-dom';
+
+// function Info() {
+//   const { firstname } = useParams();
+//   return <h1>Hello, {firstname}!</h1>;
+// }
+
+// export default function App() {
+//   return (
+//     <BrowserRouter>
+//       <nav>
+//         <Link to="/customer/Emil">Emil</Link> | 
+//         <Link to="/customer/Tobias">Tobias</Link> |
+//         <Link to="/customer/Linus">Linus</Link>
+//       </nav>
+
+//       <Routes>
+//         <Route path="/customer/:firstname" element={<Info />} />
+//       </Routes>
+//     </BrowserRouter>
+//   );
+// }
 
 
 // import styled from 'styled-components';
