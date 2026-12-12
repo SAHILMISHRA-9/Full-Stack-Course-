@@ -1,3 +1,197 @@
+import { useState } from "react";
+
+export default function App(){
+  const [selectedfruit, setSelectedFruit]=useState('banana')
+
+  const handleChange=(event)=>{
+    setSelectedFruit(event.target.value);
+  }
+  const handleSubmit=(event)=>{
+    alert(`Your favorite fruit is ${selectedfruit}`)
+    event.preventDefault();
+  }
+
+  return(
+    <form onSubmit={handleSubmit}>
+      <p>Select your favourite fruit:</p>
+      <label>
+        <input
+          type="radio"
+          name="fruit"
+          value="apple"
+          checked={selectedfruit=='apple'}
+          onChange={handleChange}
+        /> Apple
+      </label>
+      <br />
+      <label>
+        <input
+          type="radio"
+          name="fruit"
+          value='banana'
+          checked={selectedfruit==='banana'}
+          onChange={handleChange}
+        />
+      </label>
+    </form>
+  )
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import { useState } from "react";
+
+// export default function App(){
+//   // const [inputs, setInputs]=useState({});
+//   const [inputs, setInputs]=({
+//     firstname: 'John',
+//     lastname: 'Doe'
+//   })
+
+//   const handleChange=(e)=>{
+//     const name=e.target.name;
+//     const value=e.target.value;
+//     setInputs(values => ({...values,[name]:value}))
+//   }
+
+//   return(
+//     <form>
+//       <label>First name:
+//         <input
+//           type="text"
+//           name="firstname"
+//           value={inputs.firstname}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <label>Last name:
+//         <input
+//           type="text"
+//           name="lastname"
+//           value={inputs.lastname}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <p>Current values: {inputs.firstname} {inputs.lastname}</p>
+//     </form>
+//   )
+// }
+
+
+// import { useState } from "react";
+
+// export default function App(){
+//   const [inputs, setInputs]=useState({})
+
+//   const handleChange=(e)=>{
+//     const target=e.target
+//     const name=target.name
+//     const value=target.type=== 'checkbox'? target.checked : target.value
+//     setInputs(values=> ({...values,[name]:value}))
+//   }
+
+//   const handleSubmit=(event)=>{
+//     let fillings='';
+//     if(inputs.tomato) fillings+='tomato';
+//     if(inputs.onion){
+//       if(inputs.tomato) fillings+=' and ';
+//       fillings+='onion';
+//     }
+//     if(fillings== '') fillings='no fillings'
+//     alert(`${inputs.firstname} wants a burger with ${fillings}`)
+//     event.preventDefault();
+//   }
+
+//   return(
+//     <form onSubmit={handleSubmit}>
+//       <label>My name is
+//         <input
+//           type="text"
+//           name="firstname"
+//           onChange={handleChange}
+//         />
+//       </label>
+
+//       <p>I want a burger with:</p>
+//       <label>Tomato:
+//         <input
+//           type="checkbox"
+//           name="tomato"
+//           checked={inputs.tomato}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <label>Onion:
+//         <input
+//           type="checkbox"
+//           name="onion"
+//           checked={inputs.onion}
+//           onChange={handleChange}
+//         />
+//       </label>
+//       <button type="submit">Submit</button>
+//     </form>
+//   )
+// }
+
+
 // export default function App(){
 //   return(
 //     <form>
@@ -80,25 +274,25 @@
 // }
 
 
-import { useState } from "react";
+// import { useState } from "react";
 
-export default function App(){
-  const [myCar, setMyCar]=useState("Ford")
+// export default function App(){
+//   const [myCar, setMyCar]=useState("Ford")
 
-  const handleChange = (event) =>{
-    setMyCar(event.target.value)
-  }
+//   const handleChange = (event) =>{
+//     setMyCar(event.target.value)
+//   }
 
-  return(
-    <form>
-      <select value={myCar} onChange={handleChange}>
-        <option value="Ford">Ford</option>
-        <option value="Volvo">Volvo</option>
-        <option value="Fiat">Fiat</option>
-      </select>
-    </form>
-  )
-}
+//   return(
+//     <form>
+//       <select value={myCar} onChange={handleChange}>
+//         <option value="Ford">Ford</option>
+//         <option value="Volvo">Volvo</option>
+//         <option value="Fiat">Fiat</option>
+//       </select>
+//     </form>
+//   )
+// }
 
 
 
