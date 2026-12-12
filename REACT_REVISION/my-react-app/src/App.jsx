@@ -1,45 +1,110 @@
-import { useState } from "react";
+// import { useState } from "react";
+// import { Suspense, lazy } from "react";
 
-export default function App(){
-  const [selectedfruit, setSelectedFruit]=useState('banana')
+// const Header=lazy(()=> import('./components/Header'));
+// const Content=lazy(()=> import('./components/Content'))
+// const Sidebar=lazy(()=> import('./components/Sidebar'))
 
-  const handleChange=(event)=>{
-    setSelectedFruit(event.target.value);
-  }
-  const handleSubmit=(event)=>{
-    alert(`Your favorite fruit is ${selectedfruit}`)
-    event.preventDefault();
-  }
-
-  return(
-    <form onSubmit={handleSubmit}>
-      <p>Select your favourite fruit:</p>
-      <label>
-        <input
-          type="radio"
-          name="fruit"
-          value="apple"
-          checked={selectedfruit=='apple'}
-          onChange={handleChange}
-        /> Apple
-      </label>
-      <br />
-      <label>
-        <input
-          type="radio"
-          name="fruit"
-          value='banana'
-          checked={selectedfruit==='banana'}
-          onChange={handleChange}
-        />
-      </label>
-    </form>
-  )
-}
+// export default function App(){
+//   return(
+//     <div>
+//       <Suspense fallback={<div>Loading..</div>}>
+//         <Header />
+//         <div style={{display: 'flex'}}>
+//           <Sidebar />
+//           <Content />
+//         </div>
+//       </Suspense>
+//     </div>
+//   );
+// }
 
 
 
 
+
+
+
+
+
+
+
+// import { useState } from "react";
+
+// export default function App(){
+//   const [selectedfruit, setSelectedFruit]=useState('banana')
+
+//   const handleChange=(event)=>{
+//     setSelectedFruit(event.target.value);
+//   }
+//   const handleSubmit=(event)=>{
+//     alert(`Your favorite fruit is ${selectedfruit}`)
+//     event.preventDefault();
+//   }
+
+//   return(
+//     <form onSubmit={handleSubmit}>
+//       <p>Select your favourite fruit:</p>
+//       <label>
+//         <input
+//           type="radio"
+//           name="fruit"
+//           value="apple"
+//           checked={selectedfruit=='apple'}
+//           onChange={handleChange}
+//         /> Apple
+//       </label>
+//       <br />
+//       <label>
+//         <input
+//           type="radio"
+//           name="fruit"
+//           value='banana'
+//           checked={selectedfruit==='banana'}
+//           onChange={handleChange}
+//         />Banana
+//       </label>
+//       <br />
+//       <label>
+//         <input  
+//           type="radio"
+//           name="fruit"
+//           value="cherry"
+//           checked={selectedfruit=== 'cherry'}
+//           onChange={handleChange}
+//         /> Cherry
+//       </label>
+//       <br />
+//       <button type="submit">Submit</button>
+//     </form>
+//   )
+// }
+
+// import {createPortal} from 'react-dom';
+// export default function App(){
+//   return createPortal(
+//     <div>
+//       Welcome
+//     </div>,
+//     document.body
+//   );
+// }
+
+
+// import { Suspense ,lazy} from "react";
+// // import Fruits from "./components/Fruits";
+
+// const Fruits=lazy(()=> import('./components/Fruits'))
+
+// export default function App(){
+//   return(
+//     <div>
+//       <Suspense fallback={<div>Loading...</div>}>
+//         <Fruits />
+//       </Suspense>
+//     </div>
+//   )
+// }
 
 
 
