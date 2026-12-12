@@ -1,3 +1,51 @@
+import { useState } from "react";
+
+export default function App(){
+  const [color,setColor]=useState("red");
+
+  return(
+    <>
+      <h1>My favorite color is {color}</h1>
+      <button
+        type="button"
+        onClick={()=>setColor("pink")}>
+        Pink
+      </button>
+      <button
+        type="button"
+        onClick={()=>setColor("blue")}>
+        Blue
+      </button>
+      <button
+        type="button"
+        onClick={()=>setColor("green")}>
+        Green
+      </button>
+      <button
+        type="button"
+        onClick={()=>setColor("red")}>
+        Red
+      </button>
+    </>
+  )
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // function withBorder(WrapperComponent){
 //   return function NewComponent(props){
 //     return(
@@ -23,40 +71,19 @@
 //   )
 // }
 
-import {createRoot} from 'react-dom/client'
-import './MyStyle.scss'
+// import {createRoot} from 'react-dom/client'
+// import './MyStyle.scss'
 
-export default function App(){
-  return(
-    <>
-      <h1>My Header 1</h1>
-      <h2>My Header 2</h2>
-      <h3>My Header 3</h3>
-    </>
+// export default function App(){
+//   return(
+//     <>
+//       <h1>My Header 1</h1>
+//       <h2>My Header 2</h2>
+//       <h3>My Header 3</h3>
+//     </>
     
-  )
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+//   )
+// }
 
 
 // import { useState, useTransition } from "react";
