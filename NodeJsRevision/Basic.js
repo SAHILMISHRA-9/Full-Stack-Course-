@@ -84,9 +84,26 @@ getData();
 
 // Http request
 
-const http=require('http')
-http.createServer('http.example.com',res=>{
-    let data='';
-    res.on('data',chunk=>data+=chunk);
-    res.on('end',()=>console.log(data));
-})
+// const http=require('http')
+// http.createServer('http.example.com',res=>{
+//     let data='';
+//     res.on('data',chunk=>data+=chunk);
+//     res.on('end',()=>console.log(data));
+// })
+
+
+// const fs=require('fs')
+
+// fs.readFile('myFile.txt','utf8',(err,data)=>{
+//     if(err) throw err;
+//     console.log(data);
+// });
+
+
+// const http=require('http')
+
+// http.createServer('https//example.com',res=>{
+//     let data='';
+//     res.on('data',chunk=>data=+chunk);
+//     res.on('end',()=>console.log(data));
+// });
