@@ -1,3 +1,78 @@
+// import { useRef } from "react";
+
+// export default function App(){
+//   const inputElement=useRef()
+
+//   const focusInput=()=>{
+//     inputElement.current.focus();
+//   }
+
+//   return(
+//     <>
+//       <input type="text" ref={inputElement}/>
+//       <button onClick={focusInput}>Focus Input</button>
+//     </>
+//   )
+// }
+import { useEffect, useRef, useState } from "react";
+
+export default function App(){
+  const [inputValue, setInputValue]=useState("");
+  const [previousValue, setPreviousValue]=useState("")
+  const previousInputValue=useRef("")
+
+  useEffect(()=>{
+    setPreviousValue(previousInputValue.current)
+    previousInputValue.current=inputValue;
+  },[inputValue])
+
+  return(
+    <>
+      <input type="text" value={inputValue} onChange={(e)=> setInputValue(e.target.value)}/>
+      <h2>Current Value: {inputValue}</h2>
+      <h2>Previous Value: {previousValue}</h2>
+      {/* <button onClick={focusInput}>Focus Input</button> */}
+    </>
+  )
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // import { useState } from "react";
 
 // export default function App(){
@@ -92,45 +167,45 @@
 // }
 
 
-import { useState,createContext, useContext } from "react";
+// import { useState,createContext, useContext } from "react";
 
-const UserContext=createContext();
+// const UserContext=createContext();
 
-function Component1(){
-  const [user, setUser]=useState("Linus");
+// function Component1(){
+//   const [user, setUser]=useState("Linus");
 
-  return(
-    <UserContext.Provider value={user}>
-      <h1>{`Hello ${user}!`}</h1>
-      <Component2 />
-    </UserContext.Provider>
-  )
-}
+//   return(
+//     <UserContext.Provider value={user}>
+//       <h1>{`Hello ${user}!`}</h1>
+//       <Component2 />
+//     </UserContext.Provider>
+//   )
+// }
 
-function Component2(){
-  return(
-    <>
-      <h1>Component 2</h1>
-      <Component3 />
-    </>
-  )
-}
+// function Component2(){
+//   return(
+//     <>
+//       <h1>Component 2</h1>
+//       <Component3 />
+//     </>
+//   )
+// }
 
-function Component3(){
-  const user=useContext(UserContext)
-  return(
-    <>
-      <h1>Component 3</h1>
-      <h2>{`Hello ${user} again!`}</h2>
-    </>
-  )
-}
+// function Component3(){
+//   const user=useContext(UserContext)
+//   return(
+//     <>
+//       <h1>Component 3</h1>
+//       <h2>{`Hello ${user} again!`}</h2>
+//     </>
+//   )
+// }
 
-export default function App(){
-  return(
-    <Component1 />
-  )
-}
+// export default function App(){
+//   return(
+//     <Component1 />
+//   )
+// }
 
 
 
