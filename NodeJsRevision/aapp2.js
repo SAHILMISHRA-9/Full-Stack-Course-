@@ -82,30 +82,69 @@ const { resolve } = require('dns');
 
 
 
-myPromise
-    .then(
-        result=>console.log(result),
-        error=>console.log(error)
-    );
+// myPromise
+//     .then(
+//         result=>console.log(result),
+//         error=>console.log(error)
+//     );
 
-myPromise 
-    .then(result=>console.log(result))
-    .catch(error=>console.log(error))
+// myPromise 
+//     .then(result=>console.log(result))
+//     .catch(error=>console.log(error))
 
-myPromise
-    .then(result=>console.log(result))
-    .catch(error=>console.log(error))
-    .finally(()=> console,log('Operation completed'));
+// myPromise
+//     .then(result=>console.log(result))
+//     .catch(error=>console.log(error))
+//     .finally(()=> console,log('Operation completed'));
 
-const fs=require('fs').promises
-const promise1=Promise.resolve('First result')
-const promise2=new Promise((resolve)=> setTimeout(()=> resolve('Secobd result'),1000))
-const promise3=fs.readFile('data.txt','utf8');
+// const fs=require('fs').promises
+// const promise1=Promise.resolve('First result')
+// const promise2=new Promise((resolve)=> setTimeout(()=> resolve('Secobd result'),1000))
+// const promise3=fs.readFile('data.txt','utf8');
 
-Promise.all([promise1,promise2,promise3])
-    .then(results=>{
-        console.log('Results',results);
+// Promise.all([promise1,promise2,promise3])
+//     .then(results=>{
+//         console.log('Results',results);
+//     })
+//     .catch(error =>{
+//         console.error('Error in one of the promise:',error);
+//     });
+
+// const Promise1=new Promise(resolve=> setTimeout(()=> resolve('First result'),1000));
+// const Promise2=new Promise(resolve=> setTimeout(()=> resolve('First result'),1000));
+
+// Promise.race([Promise1,Promise2])
+//     .then(result=>{
+//         console.log('Fastest result:',result);
+//     });
+
+// function fetchData(){
+//     return new Promise((resolve,reject)=>{
+//         reject(new Error('Network error'));
+//     });
+// }
+// fetchData()
+//     .then(
+//         data=>console.log('Data',data),
+//         error=>console.log('Error handled in then',error.message)
+//     );
+
+// fetchData()
+//     .then(data=>console.log('Data',data))
+//     .then(error=>console.log('Error handled in catch',error.message))
+
+
+async function getData() {
+    console.log('Starting...');
+    const result=await someAsyncOperation();
+    console.log(`Result: ${result}`);
+    return result;
+}
+
+function someAsyncOperation(){
+    return new Promise(resolve=>{
+        setTimeout(()=> resolve('Operation completed'),1000);
     })
-    .catch(error =>{
-        console.error('Error in one of the promise:',error);
-    });
+}
+
+getData().then(data=> console.log('Final data',data));
