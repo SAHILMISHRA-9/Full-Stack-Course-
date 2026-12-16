@@ -147,4 +147,11 @@ function someAsyncOperation(){
     })
 }
 
+
 getData().then(data=> console.log('Final data',data));
+getData()
+
+
+
+
+
