@@ -205,43 +205,72 @@ const { fchmodSync, futimesSync } = require('fs');
 // })
 
 
-function fetchData(id){
-    return new Promise(resolve=>{
-        setTimeout(()=> resolve(`Data for ID ${id}`),1000)
-    });
+// function fetchData(id){
+//     return new Promise(resolve=>{
+//         setTimeout(()=> resolve(`Data for ID ${id}`),1000)
+//     });
+// }
+
+// // Seqential Operation
+// async function fetchSeqential() {
+//     console.time('Sequential');
+//     const data1=await fetchData(1);
+//     const data2=await fetchData(2);
+//     const data3=await fetchData(3);
+//     console.timeEnd('seqential');
+//     return [data1,data2,data3];
+// }
+
+// // Parallel Operation
+
+// async function fetchParallel() {
+//     console.time('parallel')
+//     const results=await Promise.all([
+//         fetchData(1),
+//         fetchData(2),
+//         fetchData(3)
+//     ]);
+//     console.timeEnd('parallel')
+//     return results;
+// }
+
+// async function runDemo(){
+//     console.log('Running sequentially...');
+//     const seqResults=await fetchSeqential();
+//     console.log(seqResults);
+
+//     console.log('\nRunning in parallel...')
+//     const parResults=await fetchParallel();
+//     console.log(parResults);
+// }
+
+// runDemo();
+
+
+function getUser(userId,callback){
+    setTimeout(()=>{
+        callback(null,{id:userId,name:'John'});
+    },1000);
 }
 
-// Seqential Operation
-async function fetchSeqential() {
-    console.time('Sequential');
-    const data1=await fetchData(1);
-    const data2=await fetchData(2);
-    const data3=await fetchData(3);
-    console.timeEnd('seqential');
-    return [data1,data2,data3];
+function getUserPosts(user,callback){
+    setTimeout(()=>{
+        callback(null,['Post 1','Post 2']);
+    },1000);
 }
 
-// Parallel Operation
+getUser(1,(error,user)=>{
+    if(error){
+        console.error(error);
+        return
+    }
+    console.log('User:',user);
 
-async function fetchParallel() {
-    console.time('parallel')
-    const results=await Promise.all([
-        fetchData(1),
-        fetchData(2),
-        fetchData(3)
-    ]);
-    console.timeEnd('parallel')
-    return results;
-}
-
-async function runDemo(){
-    console.log('Running sequentially...');
-    const seqResults=await fetchSeqential();
-    console.log(seqResults);
-
-    console.log('\nRunning in parallel...')
-    const parResults=await fetchParallel();
-    console.log(parResults);
-}
-
-runDemo();
+    getUserPosts(user,(error,posts)=>{
+        if(error){
+            console.error(error);
+            return;
+        }
+        console.log('Posts:',posts);
+    })
+})
