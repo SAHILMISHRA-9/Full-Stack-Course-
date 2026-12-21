@@ -3,8 +3,9 @@
 // Promise.resolve().then(()=>console.log('Second'));
 // console.log('Fourth')
 
-const { resolve } = require('dns');
-const { fchmodSync, futimesSync } = require('fs');
+// const { resolve } = require('dns');
+// const { fchmodSync, futimesSync } = require('fs');
+// const { useEffect } = require('react');
 
 // const { error } = require('console');
 // const { resolve } = require('dns');
@@ -247,30 +248,74 @@ const { fchmodSync, futimesSync } = require('fs');
 // runDemo();
 
 
-function getUser(userId,callback){
-    setTimeout(()=>{
-        callback(null,{id:userId,name:'John'});
-    },1000);
-}
+// function getUser(userId,callback){
+//     setTimeout(()=>{
+//         callback(null,{id:userId,name:'John'});
+//     },1000);
+// }
 
-function getUserPosts(user,callback){
-    setTimeout(()=>{
-        callback(null,['Post 1','Post 2']);
-    },1000);
-}
+// function getUserPosts(user,callback){
+//     setTimeout(()=>{
+//         callback(null,['Post 1','Post 2']);
+//     },1000);
+// }
 
-getUser(1,(error,user)=>{
-    if(error){
-        console.error(error);
-        return
-    }
-    console.log('User:',user);
+// getUser(1,(error,user)=>{
+//     if(error){
+//         console.error(error);
+//         return
+//     }
+//     console.log('User:',user);
 
-    getUserPosts(user,(error,posts)=>{
-        if(error){
-            console.error(error);
-            return;
-        }
+//     getUserPosts(user,(error,posts)=>{
+//         if(error){
+//             console.error(error);
+//             return;
+//         }
+//         console.log('Posts:',posts);
+//     })
+// })
+
+
+// function getUserPromise(userId){
+//     return new Promise(resolve=>{
+//         setTimeout(()=>{
+//             resolve({id:userId,name:'John'});
+//         },1000);
+//     })
+// }
+
+// function getUserPosts(user){
+//     return new Promise(resolve=>{
+//         setTimeout(()=>{
+//             resolve(['Post 1','Post 2'])
+//         },1000)
+//     })
+// }
+
+// getUserPromise(1)
+//     .then(user=>{
+//         console.log('User',user);
+//         return getUserPostsPromise(user);
+//     })
+//     .then(posts=>{
+//         console.log('Posts:',posts);
+//     })
+//     .catch(error=>{
+//         console.log(error)
+//     })
+
+
+async function getUserAndPosts() {
+    try{
+        const user=await getUserPromise(1);
+        console.log('User:',user);
+
+        const posts=await getUserPostsPromise(user);    
         console.log('Posts:',posts);
-    })
-})
+    }catch(error){
+        console.error(error);
+    }
+}
+
+getUserAndPosts();
