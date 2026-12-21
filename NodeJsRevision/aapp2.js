@@ -4,6 +4,7 @@
 // console.log('Fourth')
 
 const { resolve } = require('dns');
+const { fchmodSync, futimesSync } = require('fs');
 
 // const { error } = require('console');
 // const { resolve } = require('dns');
@@ -134,24 +135,64 @@ const { resolve } = require('dns');
 //     .then(error=>console.log('Error handled in catch',error.message))
 
 
-async function getData() {
-    console.log('Starting...');
-    const result=await someAsyncOperation();
-    console.log(`Result: ${result}`);
-    return result;
+// async function getData() {
+//     console.log('Starting...');
+//     const result=await someAsyncOperation();
+//     console.log(`Result: ${result}`);
+//     return result;
+// }
+
+// function someAsyncOperation(){
+//     return new Promise(resolve=>{
+//         setTimeout(()=> resolve('Operation completed'),1000);
+//     })
+// }
+
+
+// getData().then(data=> console.log('Final data',data));
+
+
+
+
+// async function getData() {
+//     console.log('Starting...')
+//     const result=await someAsyncOperation();
+//     console.log(`Result: ${result}`)
+//     return result;
+// }
+
+// function someAsyncOperation(){
+//     return new Promise(resolve=>{
+//         setTimeout(()=> resolve('Operation completed'),1000);
+//     })
+// }
+
+// getData().then(data=>console.log('Final data:',data))
+
+
+
+// const fs=require('fs').promises;
+
+// async function readFile() {
+//     try{
+//         const data=await fs.readFile('myFile.txt','utf8');
+//         console.log(data);
+//     }catch(error){
+//         console.log('Error reading file:',error);
+//     }
+// }
+
+// readFile();
+
+
+async function fetchUserData() {
+    try{
+        const response=await fetch('https://api.example.com/users/1')
+        if(!response.ok){
+            throw new Error(`HTTP error: ${response.status}`)
+        }
+        const user=await response.json();
+        console.log(`User data:`);
+        return user;
+    }
 }
-
-function someAsyncOperation(){
-    return new Promise(resolve=>{
-        setTimeout(()=> resolve('Operation completed'),1000);
-    })
-}
-
-
-getData().then(data=> console.log('Final data',data));
-getData()
-
-
-
-
-
