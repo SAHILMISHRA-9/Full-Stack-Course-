@@ -1,9 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function AboutPage(){
     return(
         <section>
             <div className="about">
+                <Link href="/about/mission"><h2>MISSION</h2></Link>
                 <Image 
                     alt="3D Master community- A group of makers cpllaborating on 3D printing projects"
                     className="about-img" 
