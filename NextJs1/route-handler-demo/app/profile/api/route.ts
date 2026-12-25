@@ -8,6 +8,7 @@ export async function GET(request: NextRequest){
     console.log(headerList.get("Authorization"))
 
     const theme=request.cookies.get("theme")
+    
     console.log(theme)
     
 
